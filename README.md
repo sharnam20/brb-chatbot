@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # B2B Strategy Intake Chatbot with State-Aware Branching
 
 An AI-powered B2B discovery chatbot that conducts 8 SPIN-methodology questions, classifies founders into strategy buckets, and generates downloadable Markdown briefs.
@@ -222,3 +223,6 @@ Every session has a UUID. Copy it from the chat header or history page and paste
 **LLM errors**: The app falls back to rule-based classification automatically. Check your Groq API key.
 
 **Frontend can't reach backend**: Ensure backend is on port 5000. The Vite proxy forwards `/api` requests automatically.
+=======
+# brb-chatbot
+>>>>>>> 5a6183f49b5541be4ad2a534d468507dc3c5fd03
