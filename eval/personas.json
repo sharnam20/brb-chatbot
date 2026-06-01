@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Sales Driven Founder",
+    "description": "B2B SaaS founder with 3 years in market, strong product but struggling with pipeline predictability and conversion rates.",
+    "expectedBucket": "Sales",
+    "answers": [
+      "We sell a B2B project management SaaS to mid-market companies, been operating for 3 years with 40 customers.",
+      "Our sales process is mostly founder-led, we do outbound cold email and demos but close rate is around 15%.",
+      "We generate about 80 leads per month but only 12 convert to paying customers, it's very inconsistent.",
+      "If conversion stays at 15% we'll miss our $2M ARR target by Q3 and may need to raise a bridge round.",
+      "If we had a repeatable sales playbook with clear stages and scripts, we could probably 3x our close rate.",
+      "The biggest bottleneck is that every deal is handled differently, there's no standard process or CRM discipline.",
+      "We've had pricing objections but mostly it's just that our sales cycle is too long and deals go cold.",
+      "In 90 days I need to close 10 new enterprise deals to hit our Series A metrics."
+    ]
+  },
+  {
+    "name": "Brand Focused Founder",
+    "description": "Agency founder pivoting to productized services, struggling with differentiation in a crowded market.",
+    "expectedBucket": "Brand",
+    "answers": [
+      "We run a B2B marketing agency that's pivoting to a productized service model, been operating 5 years.",
+      "Our brand positioning is unclear — we do everything for everyone and prospects can't tell us apart from competitors.",
+      "The biggest obstacle is that we look identical to 50 other agencies, no clear differentiation or unique angle.",
+      "If we can't differentiate, we'll keep competing on price and our margins will continue to erode below 20%.",
+      "If our brand clearly communicated our niche, we could charge 40% more and attract better-fit clients.",
+      "Our current market positioning is generic — we say we do 'full-service digital marketing' which means nothing.",
+      "We have no consistent messaging, every proposal looks different and our website hasn't been updated in 2 years.",
+      "In 90 days I need to reposition the brand and land 3 retainer clients at $10k/month."
+    ]
+  },
+  {
+    "name": "Pricing Confused Founder",
+    "description": "SaaS founder with strong product-market fit but no coherent pricing strategy, constantly discounting.",
+    "expectedBucket": "Pricing",
+    "answers": [
+      "We sell a B2B analytics platform to e-commerce brands, 2 years old with 60 paying customers.",
+      "Our pricing is completely ad-hoc — we charge whatever the customer seems willing to pay, no standard tiers.",
+      "We get pricing objections on almost every deal and end up discounting 30-50% to close, killing our margins.",
+      "If we keep discounting, our LTV drops below $3k and we can't justify the $800 CAC we're currently spending.",
+      "If we had a value-based pricing model with clear tiers, we could probably double revenue without new customers.",
+      "We currently determine pricing by gut feel and what competitors charge, no value-based methodology.",
+      "Our revenue model is month-to-month with no annual contracts, so churn is high and revenue is unpredictable.",
+      "In 90 days I need to implement a pricing strategy that stops the discounting and improves our gross margin."
+    ]
+  },
+  {
+    "name": "Operations Heavy Founder",
+    "description": "B2B services company that has grown fast but operations are chaotic, everything depends on the founder.",
+    "expectedBucket": "Ops",
+    "answers": [
+      "We provide B2B HR consulting services to SMBs, been operating 4 years with 25 clients and 12 staff.",
+      "Our internal operations are entirely tribal knowledge — nothing is documented, everything runs through me.",
+      "The biggest bottleneck is client onboarding, it takes 3 weeks and requires my direct involvement every time.",
+      "If operational inefficiencies continue, I can't take on more than 30 clients without burning out my team.",
+      "If we had documented processes and automation, our current team could support 60 clients without new hires.",
+      "Our workflow is completely manual — we use email and spreadsheets for everything, no project management tools.",
+      "We have delays and errors in deliverables because there's no standard process, each consultant does it differently.",
+      "In 90 days I need to document our top 5 processes and hire an ops manager so I can step back from delivery."
+    ]
+  },
+  {
+    "name": "GTM Founder",
+    "description": "Early-stage B2B startup with a validated product but no clear go-to-market strategy or defined ICP.",
+    "expectedBucket": "GTM",
+    "answers": [
+      "We built a B2B compliance automation tool for fintech companies, just launched 6 months ago with 5 customers.",
+      "Our go-to-market is undefined — we've tried inbound content, cold outreach, and partnerships with no clear focus.",
+      "The single biggest bottleneck to customer acquisition is that we don't know which channel actually works for us.",
+      "If our GTM doesn't scale in the next 6 months, we'll burn through our seed funding without hitting Series A metrics.",
+      "If we had a clear GTM playbook with a defined ICP and 2 proven channels, we could hit $500k ARR in 90 days.",
+      "We haven't defined our ICP beyond 'fintech companies' — we're talking to everyone and converting no one.",
+      "Our market entry strategy was to build and hope, we have no distribution partnerships or channel strategy.",
+      "In 90 days I need to identify our primary acquisition channel and generate 20 qualified pipeline opportunities."
+    ]
+  },
+  {
+    "name": "Technical Founder",
+    "description": "Engineer-turned-founder with excellent product but no commercial skills, struggling with all go-to-market aspects.",
+    "expectedBucket": "GTM",
+    "answers": [
+      "I'm a technical founder, we built a B2B API infrastructure product for developers, 18 months old with 8 customers.",
+      "I have no sales or marketing background — our GTM is basically word of mouth and developer communities.",
+      "We can't acquire customers at scale because I don't know how to build a repeatable go-to-market motion.",
+      "If we don't figure out GTM in the next quarter, we'll run out of runway and have to shut down or pivot.",
+      "If we had a clear channel strategy and ICP definition, I could hire a sales person and give them a playbook.",
+      "Our current distribution is entirely organic — GitHub stars, developer forums, and referrals from existing users.",
+      "We have no marketing budget, no content strategy, and no outbound motion — just a great product with no audience.",
+      "In 90 days I need to define our ICP, pick one acquisition channel, and generate 10 qualified demos."
+    ]
+  },
+  {
+    "name": "Bootstrapped Founder",
+    "description": "Profitable bootstrapped B2B founder looking to scale but constrained by operational capacity and process gaps.",
+    "expectedBucket": "Ops",
+    "answers": [
+      "We're a bootstrapped B2B bookkeeping service for small businesses, 6 years old, profitable with 80 clients.",
+      "Our operations are entirely manual and founder-dependent — I personally review every client deliverable.",
+      "The biggest delay is month-end close — it takes 2 weeks because we have no standardized workflow.",
+      "If I can't systematize operations, I'm capped at 80 clients forever and can't take a vacation without things breaking.",
+      "If we had automated workflows and SOPs, we could onboard 20 new clients per month without adding headcount.",
+      "Our internal systems are QuickBooks, email, and a shared Google Drive — no project management or automation.",
+      "We have constant errors in client reports because there's no checklist or quality control process.",
+      "In 90 days I need to document all processes, implement a project management tool, and hire a junior accountant."
+    ]
+  },
+  {
+    "name": "SaaS Founder",
+    "description": "B2B SaaS founder at $500k ARR struggling with pricing tiers and expansion revenue strategy.",
+    "expectedBucket": "Pricing",
+    "answers": [
+      "We sell a B2B CRM for real estate agencies, 2.5 years old, $500k ARR with 120 customers on monthly plans.",
+      "Our pricing model is a flat $299/month for everyone — no tiers, no usage-based pricing, no annual discounts.",
+      "We have zero expansion revenue — every customer pays the same regardless of usage, team size, or value received.",
+      "If we don't implement expansion revenue, we'll need to acquire 200 new customers just to double ARR.",
+      "If we had a tiered pricing model with seat-based expansion, we could grow ARR 40% from existing customers alone.",
+      "We currently determine pricing based on what we charged our first customer 2 years ago — never revisited it.",
+      "Our churn is 8% monthly because customers don't see differentiated value at different usage levels.",
+      "In 90 days I need to launch a new pricing model with 3 tiers and convert 30% of customers to higher plans."
+    ]
+  },
+  {
+    "name": "Agency Founder",
+    "description": "Digital agency founder with strong delivery but weak brand differentiation and positioning in a saturated market.",
+    "expectedBucket": "Brand",
+    "answers": [
+      "We run a B2B SEO and content agency for SaaS companies, 4 years old with 18 retainer clients.",
+      "Our brand is completely undifferentiated — we look like every other SEO agency and compete purely on price.",
+      "The biggest obstacle is that prospects can't tell why we're better than the 500 other agencies pitching them.",
+      "If we can't differentiate our brand, we'll keep losing deals to cheaper offshore agencies and our revenue will plateau.",
+      "If we had a clear brand story and niche positioning, we could charge 3x more and attract enterprise clients.",
+      "Our current market positioning is 'we do SEO and content for SaaS' — no unique angle, no clear differentiation.",
+      "We have no thought leadership, no case studies, and no content strategy — just a generic website and cold outreach.",
+      "In 90 days I need to define our niche, publish 10 case studies, and reposition as the go-to agency for Series A SaaS."
+    ]
+  },
+  {
+    "name": "Marketplace Founder",
+    "description": "B2B marketplace founder struggling with both supply and demand acquisition — classic chicken-and-egg GTM problem.",
+    "expectedBucket": "GTM",
+    "answers": [
+      "We're building a B2B marketplace connecting manufacturers with distributors, 1 year old with 30 suppliers and 15 buyers.",
+      "Our go-to-market is stuck in a chicken-and-egg problem — suppliers won't join without buyers and vice versa.",
+      "The single biggest bottleneck is that we don't have a clear strategy for which side of the marketplace to prioritize.",
+      "If we don't solve the supply-demand imbalance in 6 months, our seed funding will run out with no clear path to GMV.",
+      "If we had a clear GTM strategy focused on one vertical and one geography, we could create a liquidity pocket.",
+      "Our current market entry approach is to onboard everyone — no focus on vertical, geography, or use case.",
+      "We have no channel partnerships, no distribution strategy, and no clear ICP for either side of the marketplace.",
+      "In 90 days I need to pick one vertical, onboard 20 active buyers, and generate $100k in facilitated GMV."
+    ]
+  },
+  {
+    "name": "B2B Founder",
+    "description": "Enterprise B2B founder with long sales cycles struggling to build a predictable revenue pipeline.",
+    "expectedBucket": "Sales",
+    "answers": [
+      "We sell enterprise B2B compliance software to financial institutions, 4 years old with 15 enterprise clients.",
+      "Our sales process is 9-12 months long, involves 8+ stakeholders, and we have no formal enterprise sales methodology.",
+      "We generate 5-8 qualified enterprise leads per quarter but our pipeline is completely unpredictable and inconsistent.",
+      "If our sales cycle stays at 12 months with no predictability, we can't forecast revenue and investors lose confidence.",
+      "If we had a structured enterprise sales process with clear stages and champion-building tactics, we could cut cycle to 6 months.",
+      "Our current sales approach is relationship-based — we rely on referrals and existing relationships with no outbound motion.",
+      "We have no sales playbook, no objection handling framework, and no multi-threading strategy for complex deals.",
+      "In 90 days I need to implement an enterprise sales methodology and build a pipeline of 20 qualified opportunities."
+    ]
+  },
+  {
+    "name": "Growth Founder",
+    "description": "Post-product-market-fit founder ready to scale but needs a structured GTM and sales system to support growth.",
+    "expectedBucket": "Sales",
+    "answers": [
+      "We sell a B2B HR automation platform to mid-market companies, 3 years old, $1.2M ARR growing 15% month-over-month.",
+      "Our sales process is working but it's entirely founder-led — I close every deal personally and can't delegate it.",
+      "We generate 50 inbound leads per month but our conversion is inconsistent because there's no standard sales process.",
+      "If I can't build a sales team and process, I'll become the bottleneck to growth and we'll plateau at $2M ARR.",
+      "If we had a documented sales playbook and trained 2 AEs, we could 3x pipeline without my direct involvement.",
+      "Our current pipeline management is in a spreadsheet — no CRM, no deal stages, no forecasting methodology.",
+      "We have strong product-market fit and good inbound but no repeatable system to convert leads to revenue at scale.",
+      "In 90 days I need to hire 2 AEs, implement a CRM, and document a sales playbook so I can step back from selling."
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "name": "b2b-strategy-chatbot",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "evaluate": "cd eval && node evaluate.js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

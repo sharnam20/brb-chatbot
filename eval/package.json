@@ -1,0 +1,12 @@
+{
+  "name": "b2b-chatbot-eval",
+  "version": "1.0.0",
+  "scripts": {
+    "evaluate": "node evaluate.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "groq-sdk": "^0.3.3",
+    "mongoose": "^8.4.1"
+  }
+}
